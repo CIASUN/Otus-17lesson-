@@ -1,12 +1,8 @@
-import React from 'react';
-
-const RegisterPage: React.FC = () => {
+export default function RegisterPage() {
   return (
     <div>
-      <h1>Регистрация</h1>
-      {/* Здесь будет форма регистрации */}
+      <h2>Register</h2>
+      <p>Registration form coming soon.</p>
     </div>
   );
-};
-
-export default RegisterPage;
+}

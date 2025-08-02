@@ -1,12 +1,20 @@
-import React from 'react';
+import { useAppDispatch } from '../hooks';
+import { login } from '../store/authSlice';
+import { useNavigate } from 'react-router-dom';
 
-const LoginPage: React.FC = () => {
+export default function LoginPage() {
+  const dispatch = useAppDispatch();
+  const navigate = useNavigate();
+
+  const handleLogin = () => {
+    dispatch(login());
+    navigate('/');
+  };
+
   return (
     <div>
-      <h1>Вход</h1>
-      {/* Здесь будет форма логина */}
+      <h2>Login</h2>
+      <button className="btn btn-primary" onClick={handleLogin}>Log In</button>
     </div>
   );
-};
-
-export default LoginPage;
+}

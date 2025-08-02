@@ -1,7 +1,3 @@
-import React from 'react';
-
-const NotFoundPage: React.FC = () => {
-  return <h1>404 — Страница не найдена</h1>;
-};
-
-export default NotFoundPage;
+export default function NotFoundPage() {
+  return <h1>404 - Page Not Found</h1>;
+}

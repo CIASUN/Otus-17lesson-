@@ -1,7 +1,3 @@
-import React from 'react';
-
-const HomePage: React.FC = () => {
-  return <h1>Главная страница</h1>;
-};
-
-export default HomePage;
+export default function HomePage() {
+  return <h1>Welcome to Home Page</h1>;
+}
